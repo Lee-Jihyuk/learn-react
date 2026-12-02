@@ -1,0 +1,14 @@
+.game-card {
+  border: 1px solid #000000;
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: burlywood;
+  display: inline-block;
+}
+.greeting {
+  border: 1px solid #000000;
+  margin: 8px;
+  padding: 12px 24px;
+  background-color: aquamarine;
+  display: inline-block;
+}
