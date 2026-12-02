@@ -13,7 +13,6 @@ const Counter = () => {
   const handleDecrease = () => {
     // num = num - 1;
     // num -= 1;
-    
     setNum(num > 0 ? num - 1 : num);
   }
 

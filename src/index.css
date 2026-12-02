@@ -2,13 +2,27 @@
   border: 1px solid #000000;
   margin: 8px;
   padding: 12px 24px;
-  background-color: burlywood;
   display: inline-block;
 }
+
+/* 등급: 실버, 골드, 다이아몬드, 챌린저 */
+.tier-silver {
+  background-color: silver;
+}
+.tier-gold {
+  background-color: gold;
+}
+.tier-diamond {
+  background-color: aquamarine;
+}
+.tier-challenger {
+  background-color: plum;
+}
+
 .greeting {
   border: 1px solid #000000;
   margin: 8px;
   padding: 12px 24px;
-  background-color: aquamarine;
   display: inline-block;
 }
+

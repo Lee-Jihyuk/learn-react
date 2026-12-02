@@ -1,8 +1,8 @@
 import React from 'react'
 
-const Greeting = () => {
+const Greeting = ({playerName, level, tierName, tier}) => {
   // logic
-  const username = "이지혁";
+  const classData = `game-card tier-${tier}`
 
   /**
    * 코드 컨벤션
@@ -14,10 +14,10 @@ const Greeting = () => {
 
   // view
   return (
-    <div className='greeting'>
-      <h2>{username}님 로그인 성공</h2>
-      <p>Lv.3, 💎등급</p>
-      <p>❤️{username}님, 반갑습니다.❤️</p>
+    <div className={classData}>
+      <h2>로그인 성공</h2>
+      <p>Lv.{level}, {tierName}</p>
+      <p>❤️{playerName}님❤️</p>
     </div>
   )
 }
